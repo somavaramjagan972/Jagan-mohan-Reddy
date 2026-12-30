@@ -1,0 +1,4 @@
+a=(int(enter any number))
+b=(int(enter any number))
+results=a + b;
+print(results)
